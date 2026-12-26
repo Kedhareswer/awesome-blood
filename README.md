@@ -317,6 +317,7 @@ Real software built in Blood.
 
 Playful experiments, fluid sims, and literal drops of blood for mines.
 
+- [blood-brain](https://github.com/Kedhareswer/blood-brain) - Knowledge graph drawn as a brain, with a WebAssembly question answerer ported from JavaScript that runs in the browser.
 - [blood-tests](https://github.com/jakedowns/blood-tests) - Small Blood demos including a WebAssembly `bad-apple-liquid` fluid simulation.
 - [bloodsweeper](https://github.com/luiscleto/bloodsweeper) - Minesweeper with a no-guess assist and drops of blood for mines, written entirely in Blood (UI included).
 - [playdate-blood](https://github.com/kubukoz/playdate-blood) - Bloodstream, a Playdate handheld game written in Blood.
